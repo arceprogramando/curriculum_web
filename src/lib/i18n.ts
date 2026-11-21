@@ -181,7 +181,7 @@ export const LOCALE_CONFIG: Record<Locale, {
       currentPractices: 'Prácticas actuales',
       viewAllPractices: 'Ver todas las prácticas',
       readGuide: 'Leer guía',
-      rhcsaBlogTitle: 'Práctica RHCSA / sysadmin',
+      rhcsaBlogTitle: 'Práctica Sysadmin',
       rhcsaBlogDescription:
         'Sitio de práctica interactiva (tiempos, modos Flatpak/Podman, glosario) mientras preparo el path RHCSA. Abajo, notas recientes del blog en este portfolio.',
       rhcsaPracticeSiteUrl: 'https://exam-sysadmin-practice.arceprog.dev/',
@@ -305,7 +305,7 @@ export const LOCALE_CONFIG: Record<Locale, {
       currentPractices: 'Current practice',
       viewAllPractices: 'View all practice logs',
       readGuide: 'Read guide',
-      rhcsaBlogTitle: 'RHCSA / sysadmin practice',
+      rhcsaBlogTitle: 'Sysadmin Practice',
       rhcsaBlogDescription:
         'Interactive practice site (timers, Flatpak/Podman modes, glossary) while I prepare the RHCSA path. Below, recent study notes on this portfolio.',
       rhcsaPracticeSiteUrl: 'https://exam-sysadmin-practice.arceprog.dev/',

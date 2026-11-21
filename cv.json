@@ -557,18 +557,6 @@
   ],
   "projects": [
     {
-      "name": "Práctica RHCSA / sysadmin",
-      "isActive": true,
-      "description": "Sitio de práctica interactiva para el path RHCSA: tiempos, modos Flatpak/Podman y glosario. Más completo que las notas del portfolio.",
-      "highlights": [
-        "Linux",
-        "RHCSA",
-        "HTML",
-        "CSS"
-      ],
-      "url": "https://exam-sysadmin-practice.arceprog.dev/"
-    },
-    {
       "name": "Creador de CV",
       "isActive": true,
       "description": "Creá tu CV online gratis: editá, previsualizá e imprimí PDF. Sin registro; datos solo en tu dispositivo.",

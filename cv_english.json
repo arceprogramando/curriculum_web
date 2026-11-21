@@ -557,18 +557,6 @@
   ],
   "projects": [
     {
-      "name": "RHCSA / sysadmin practice",
-      "isActive": true,
-      "description": "Interactive practice site for the RHCSA path: timers, Flatpak/Podman modes, and glossary. More complete than the portfolio notes.",
-      "highlights": [
-        "Linux",
-        "RHCSA",
-        "HTML",
-        "CSS"
-      ],
-      "url": "https://exam-sysadmin-practice.arceprog.dev/"
-    },
-    {
       "name": "CV Builder",
       "isActive": true,
       "description": "Free online CV builder: edit, preview and print a PDF. No signup; data stays on your device.",
